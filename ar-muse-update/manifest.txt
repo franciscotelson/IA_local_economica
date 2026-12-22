@@ -1,6 +1,6 @@
-versionCode=11
-versionName=2.0
+versionCode=12
+versionName=2.1
 parts=13
-sha256=91d01f535b18c95d1f66875b82e9b524a4fba33eb92bdf66fc0eba6319f421b8
-size=45146509
-gzSize=36625848
+sha256=a8b1e93e51abc370c9b5bf840701c32a86c369818f8cadafff9c8698ee39758b
+size=45142413
+gzSize=36627867
